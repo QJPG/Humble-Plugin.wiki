@@ -27,3 +27,12 @@ On the side of the player who has authority over the object, do this:
 func _process(_delta : float) -> void:
 	HRemoteEvent.update_remote_object_property(name, "position", position)
 ```
+
+## Make sure which update mode you will use:
+
+```gdscript
+enum PropertyUpdateModes {
+	ALWAYS,   #RPC_UNRELIABLE MODE (fast)
+	ON_CHANGE #RPC_RELIABLE MODE   (slow)
+}
+```
