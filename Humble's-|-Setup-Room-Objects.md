@@ -5,7 +5,7 @@
 ### In practice, Remote Objects can only be created by the room authority, or by the server side. After creating an object, the room authority indicates which player will have authority over the object (default is the host).
 
 ```gdscript
-"""Spawining Objetcts: <Object Unique Alias>, <Object Properties and Update Modes>, <Players who will be notified to create this object.>"""
+"""Spawnning Objects: <Object Unique Alias>, <Object Properties and Update Modes>, <Players who will be notified to create this object.>"""
 HRemoteEvent.spawn_remote_object(&"PlayerController", {"position": HRemoteServer.RemoteObject.PropertyUpdateModes.ALWAYS}, players_id_in_room)
 
 """Setting Authority"""
