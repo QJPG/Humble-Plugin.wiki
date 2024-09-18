@@ -23,3 +23,11 @@ MANAGE_CONNECTIONS //Dictionary Params: "type": NetworkEventTypes, "refuse": boo
 KICK_CONNECTION //Dictionary Params: "type": NetworkEventTypes, "target": int (kick a player from room)
 SEND_MESSAGE //Dictionary Params: "type": NetworkEventTypes, "target": int, "message": Variant (send a message to a player)
 ```
+### For players in the room to receive an event:
+```gdscript
+
+func _on_room_event(peer : int, event : Variant) -> void:
+    return
+
+HRemoteEvent.party_received_event.connect(_on_room_event)
+```
